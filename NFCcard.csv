@@ -1,0 +1,6 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
+"AE1","1","Antenna_Loop","","","","","${EXCLUDE_FROM_POS_FILES}","NFC:NFC_Antenna_25x48mm",""
+"C1","1","220nF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0603_1608Metric",""
+"D1","1","C2296","","","","","${EXCLUDE_FROM_POS_FILES}","LED_SMD:LED_0603_1608Metric",""
+"R1","1","47","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_0603_1608Metric",""
+"U1","1","NT3H2111W0FHKH","","","","","${EXCLUDE_FROM_POS_FILES}","NT3H2111W0FHKH:QFN8P50_160X160X50L40X20N","https://s3.amazonaws.com/snapeda/datasheet/NT3H2111W0FHKH_NXP_USA.pdf"
