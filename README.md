@@ -7,7 +7,7 @@ This is a credit card sized NFC card, which it can fit into your wallet nicely a
 
 # Why did I make it ?
 
-I make it to serve the purpose of convenience and to participate in Advent for fun, one part is that it's also advertise my github to people who are using it (though they can change it)
+I make it to serve the purpose of convenience and to participate in Advent for fun, one part is that it's also advertise my github to people
 
 # Process
 
