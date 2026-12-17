@@ -38,9 +38,9 @@ BOM:
 | Designator | Footprint | Quantity | Value | LCSC Part # |
 |------------|-----------|----------|-------|-------------|
 | AE1 | NFC_Antenna_25x48mm | 1 | Antenna_Loop | |
-| C1 | 603 | 1 | 220nF | |
+| C1 | 603 | 1 | 220nF | C21120 |
 | D1 | 603 | 1 | | C2296 |
-| R1 | 603 | 1 | 47 | |
+| R1 | 603 | 1 | 47 | C23182 |
 | U1 | QFN8P50_160X160X50L40X20N | 1 | NT3H2111W0FHKH | NT3H2111W0FHKH |
 
 
