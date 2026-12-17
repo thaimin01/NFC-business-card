@@ -35,11 +35,12 @@ Since am already an expert so the process is quite quick (< 30mins for the PCB a
 PCBA cost $46.23
 
 BOM:
-Designator	Footprint	Quantity	Value	LCSC Part #
-AE1	NFC_Antenna_25x48mm	1	Antenna_Loop	
-C1	603	1	220nF	
-D1	603	1	C2296	
-R1	603	1	47	
-U1	QFN8P50_160X160X50L40X20N	1	NT3H2111W0FHKH	NT3H2111W0FHKH
+| Designator | Footprint | Quantity | Value | LCSC Part # |
+|------------|-----------|----------|-------|-------------|
+| AE1 | NFC_Antenna_25x48mm | 1 | Antenna_Loop | |
+| C1 | 603 | 1 | 220nF | |
+| D1 | 603 | 1 | | C2296 |
+| R1 | 603 | 1 | 47 | |
+| U1 | QFN8P50_160X160X50L40X20N | 1 | NT3H2111W0FHKH | NT3H2111W0FHKH |
 
 
