@@ -44,3 +44,7 @@ BOM:
 | U1 | QFN8P50_160X160X50L40X20N | 1 | NT3H2111W0FHKH | NT3H2111W0FHKH |
 
 
+<img width="1450" height="702" alt="image" src="https://github.com/user-attachments/assets/5cf053bc-659b-492e-bfe1-4e07383bad69" />
+
+
+<img width="1452" height="440" alt="image" src="https://github.com/user-attachments/assets/4be29031-7fe4-4c88-b387-d67d30d6135c" />
