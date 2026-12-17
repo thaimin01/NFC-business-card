@@ -20,7 +20,8 @@ Since am already an expert so the process is quite quick (< 30mins for the PCB a
 - Finally, decorate the PCB
 
 # Some screenshots
-<img width="954" height="610" alt="image" src="https://github.com/user-attachments/assets/a22f52e5-788c-4876-b25c-961902f80d58" />
+<img width="919" height="605" alt="image" src="https://github.com/user-attachments/assets/16019778-2d67-4dd7-aac8-a74ade3127fa" />
+
 
 <img width="783" height="646" alt="image" src="https://github.com/user-attachments/assets/70569edd-9f3a-439f-accd-f0f999c63512" />
 
